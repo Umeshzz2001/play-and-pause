@@ -1,17 +1,34 @@
-# music_app
+# 🎵 PLAY & PAUSE
 
-A new Flutter project.
+A simple music player built with **Flutter** as a hands-on learning project.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* 🎵 Local MP3 music
+* ▶️ Play / Pause
+* ⏭️ Next / Previous
+* ⏱️ Seek bar
+* 🔀 Shuffle
+* 🔁 Repeat
+* ❤️ Favorites
+* 💿 Album artwork
+* 🌙 Dark / Light mode
+* 🔔 Background playback
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter & Dart
+* just_audio
+* on_audio_query
+* audio_service
+* shared_preferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Future Plans
+
+* 📂 Playlists
+* 🔍 Search
+* 🎧 Mini player
+* ☁️ Online music streaming
+* ✨ UI improvements
+
+> Built while learning Flutter, one feature at a time. 🎧
